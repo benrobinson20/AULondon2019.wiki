@@ -10,6 +10,7 @@ PowerPoint presentation from AU London
 Dynamo 2.0 file
 python code to create the GUI, which has been broken down into 5 clear steps that align to the stages of the PowerPoint presentation ( see step Python Files).
 
+
 The class was originally intended for people who are experienced in Python, but I appreciate there was a lot of interest in this class, so if the guides are not in enough detail for you current python skill level please reach out and i will add further info to the Wiki as soon as I can.
 
 ![](https://github.com/benrobinson20/AULondon2019/blob/master/Presentation/AUGraph-01.png)
@@ -34,6 +35,9 @@ https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.form?view=netfr
 
 and of course the Dynamo Forum:
 https://forum.dynamobim.com/search?q=winform
+
+Thank you to Thomas Mahon of BiMorph: https://bimorph.com/  & Alex Faur of Fabrit Global: https://www.fabritglobal.com/ for providing Python support for the fully booked class today!
+
 
 
 Good luck and have fun building your own!
